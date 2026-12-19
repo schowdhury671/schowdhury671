@@ -6,14 +6,16 @@ I earned my PhD in Computer Science from the University of Maryland, College Par
 
 [Website](https://schowdhury671.github.io/) · [Publications](https://schowdhury671.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=CEdJKCIAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/sanjoy2528/)
 
-## Accepted papers
+## 2026 papers
+
+### Accepted
 
 - **ICLR 2027** · [Structuring MoE Expert Selection for Agentic Reinforcement Learning](https://arxiv.org/abs/2610.07332)
 - **ICLR 2027** · [RLTL;DR: Self-improvement by Internalizing Self-generated Feedback](https://arxiv.org/abs/2609.37633)
 - **EACL 2027** · [Simulate to Generalize: Scaling Stateful Supervision for API-calling Agents using LLM World Models](https://arxiv.org/abs/2607.16900)  
   Previously released as [Environment-free Synthetic Data Generation for API-Calling Agents](https://machinelearning.apple.com/research/environment-free).
 
-## Recent preprints
+### Preprints
 
 - [AffectEdit: What Should an Affective Image Editing Metric Measure?](https://arxiv.org/abs/2612.28798) · Dec 2026
 - [Concept Bottleneck Multimodal LLM](https://arxiv.org/abs/2612.06589) · Dec 2026

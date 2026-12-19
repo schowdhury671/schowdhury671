@@ -1,34 +1,34 @@
+# Sanjoy Chowdhury
 
-<!--
-**schowdhury671/schowdhury671** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Research Scientist at [Apple Machine Learning Research](https://machinelearning.apple.com/). I work on making tool-calling agents efficient enough to run on devices and on compressing their reasoning. I also study how multimodal models use sound, images, and language to understand the world.
 
-Here are some ideas to get you started:
+I earned my PhD in Computer Science from the University of Maryland, College Park, and my MTech in Computer Science and Engineering from IIIT Hyderabad.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Website](https://schowdhury671.github.io/) · [Publications](https://schowdhury671.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=CEdJKCIAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/sanjoy2528/)
 
-<h3 align='center'><code>Hello Everyone! 👋<br/></code></h3>
-<h3 align='center'><code>Welcome to my GitHub Space! <br/></code></h3>
+## Accepted papers
+
+- **ICLR 2027** · [Structuring MoE Expert Selection for Agentic Reinforcement Learning](https://arxiv.org/abs/2610.07332)
+- **ICLR 2027** · [RLTL;DR: Self-improvement by Internalizing Self-generated Feedback](https://arxiv.org/abs/2609.37633)
+- **EACL 2027** · [Simulate to Generalize: Scaling Stateful Supervision for API-calling Agents using LLM World Models](https://arxiv.org/abs/2607.16900)  
+  Previously released as [Environment-free Synthetic Data Generation for API-Calling Agents](https://machinelearning.apple.com/research/environment-free).
+
+## Recent preprints
+
+- [AffectEdit: What Should an Affective Image Editing Metric Measure?](https://arxiv.org/abs/2612.28798) · Dec 2026
+- [Concept Bottleneck Multimodal LLM](https://arxiv.org/abs/2612.06589) · Dec 2026
+- [JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents](https://arxiv.org/abs/2611.16174) · Nov 2026
+
+[Explore the research garden](https://schowdhury671.github.io/research/#research-garden) · [Get in touch](https://schowdhury671.github.io/#contact)
+
+<details>
+<summary>GitHub activity</summary>
+
 <p align="center">
 
   <img height="20" align='center' src="https://visitor-badge.laobi.icu/badge?page_id=schowdhury671" alt="visitor badge"/>
 </p>
-I am Sanjoy Chowdhury,a Ph.D. student at the Computer Science Department of University of Maryland, College Park, USA. My research interest lies in the intersection of computer vision and computer audition.  
 
-I have completed my masters from the Department of Computer Science Engineering, IIIT Hyderabad, India (2017-19). Check out my [Google Scholar](https://scholar.google.com/citations?user=CEdJKCIAAAAJ&hl=en) profile for complete of publications.
-
-![Sanjoy's GitHub stats](https://github-readme-stats.vercel.app/api?username=schowdhury671&count_private=true&show_icons=true&theme=radical)
-
-
-
----
 <p align="center">
     <img
         height="180em"
@@ -43,7 +43,4 @@ I have completed my masters from the Department of Computer Science Engineering,
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=schowdhury671&hide_border=true" height="180em" />
 </p>
 
-# Reach Me:
-- [sanjoyc[at]umd[dot]edu(mailto:sanjoyc@umd.edu)  
-- [Webpage](https://schowdhury671.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/sanjoy2528/)
+</details>
